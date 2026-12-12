@@ -81,10 +81,10 @@
     "lodash.mergewith": "^4.6.2"
   },
   "devDependencies": {
-    "@babel/cli": "7.29.17",
-    "@babel/core": "7.29.19",
-    "@babel/preset-env": "7.29.17",
-    "@babel/register": "7.29.17",
+    "@babel/cli": "8.1.7",
+    "@babel/core": "8.1.7",
+    "@babel/preset-env": "8.1.5",
+    "@babel/register": "8.1.5",
     "@commitlint/cli": "21.3.0",
     "@iterable-iterator/list": "1.0.1",
     "@js-library/commitlint-config": "0.0.4",
